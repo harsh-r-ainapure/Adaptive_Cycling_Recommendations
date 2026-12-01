@@ -535,9 +535,9 @@ elif selected_page == "Adaptive Cycling Coach":
                         y="capacity_deviation",
                         color="capacity_deviation",
                         color_continuous_scale=[
-                            [0.0, "#F43F5E"],
+                            [0.0, "#EC4899"],
                             [0.5, "#E2E8F0"],
-                            [1.0, "#10B981"]
+                            [1.0, "#22D3EE"]
                         ]
                     )
 
@@ -604,7 +604,7 @@ elif selected_page == "Adaptive Cycling Coach":
                             mode="markers",
                             name="Predicted Power (RF Model)",
                             marker=dict(
-                                color="#00D084",
+                                color="#22D3EE",
                                 size=6,
                                 symbol="diamond",
                                 opacity=0.9

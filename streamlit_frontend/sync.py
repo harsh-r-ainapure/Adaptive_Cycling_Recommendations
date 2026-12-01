@@ -138,7 +138,7 @@ def render_sync_status_monitor(jwt, user_id):
                         POLLING STATUS // 4-SECOND INTERVAL
                     </span>
                 </div>
-                <span style="font-family: 'JetBrains Mono', monospace; font-size: 0.7rem; color: #10B981; letter-spacing: 0.05em;">
+                <span style="font-family: 'JetBrains Mono', monospace; font-size: 0.7rem; color: #22D3EE; letter-spacing: 0.05em;">
                     SAFE TO NAVIGATE AWAY
                 </span>
             </div>
@@ -180,10 +180,10 @@ def render_sync_status_monitor(jwt, user_id):
     # ----------------------------------------------------
     elif st.session_state.get("sync_status") == "completed":
         st.markdown("""
-        <div style="background: #0B0E15; border: 1px solid #161D2B; border-left: 4px solid #10B981; border-radius: 8px; padding: 20px 22px; margin-bottom: 22px;">
+        <div style="background: #0B0E15; border: 1px solid #161D2B; border-left: 4px solid #22D3EE; border-radius: 8px; padding: 20px 22px; margin-bottom: 22px;">
             <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px;">
                 <span class="tech-tag live">PIPELINE COMPLETED</span>
-                <span style="font-family: 'JetBrains Mono', monospace; font-size: 0.72rem; color: #10B981;">
+                <span style="font-family: 'JetBrains Mono', monospace; font-size: 0.72rem; color: #22D3EE;">
                     STATUS: READY // BASELINE MODEL TRAINED
                 </span>
             </div>
@@ -213,10 +213,10 @@ def render_sync_status_monitor(jwt, user_id):
     # ----------------------------------------------------
     elif st.session_state.get("sync_status") == "failed":
         st.markdown("""
-        <div style="background: #0B0E15; border: 1px solid #161D2B; border-left: 4px solid #EF4444; border-radius: 8px; padding: 20px 22px; margin-bottom: 22px;">
+        <div style="background: #0B0E15; border: 1px solid #161D2B; border-left: 4px solid #EC4899; border-radius: 8px; padding: 20px 22px; margin-bottom: 22px;">
             <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px;">
-                <span class="tech-tag" style="color: #EF4444; border-color: rgba(239, 68, 68, 0.35);">PIPELINE FAILED</span>
-                <span style="font-family: 'JetBrains Mono', monospace; font-size: 0.72rem; color: #EF4444;">
+                <span class="tech-tag alert">PIPELINE FAILED</span>
+                <span style="font-family: 'JetBrains Mono', monospace; font-size: 0.72rem; color: #F472B6;">
                     EXECUTION TERMINATED
                 </span>
             </div>
@@ -290,9 +290,9 @@ def show_sync_page():
     with stat_c1:
         if is_connected:
             st.markdown("""
-            <div style="background: #0B0E15; border: 1px solid #161D2B; border-left: 3px solid #10B981; border-radius: 6px; padding: 14px 18px; display: flex; justify-content: space-between; align-items: center;">
+            <div style="background: #0B0E15; border: 1px solid #161D2B; border-left: 3px solid #22D3EE; border-radius: 6px; padding: 14px 18px; display: flex; justify-content: space-between; align-items: center;">
                 <div>
-                    <div style="font-family: 'JetBrains Mono', monospace; font-size: 0.78rem; font-weight: 600; color: #10B981;">
+                    <div style="font-family: 'JetBrains Mono', monospace; font-size: 0.78rem; font-weight: 600; color: #22D3EE;">
                         STATUS: AUTHENTICATED // GARMIN CONNECT
                     </div>
                     <div style="font-family: 'JetBrains Mono', monospace; font-size: 0.72rem; color: #64748B; margin-top: 2px;">

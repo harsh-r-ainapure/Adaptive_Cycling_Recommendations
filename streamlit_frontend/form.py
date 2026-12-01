@@ -148,11 +148,11 @@ def show_form_page():
 
             if has_power == "No":
                 st.markdown("""
-                <div style="background: rgba(239, 68, 68, 0.08); border: 1px solid rgba(239, 68, 68, 0.35); border-left: 3px solid #EF4444; border-radius: 6px; padding: 12px 14px; margin-top: 14px; margin-bottom: 6px;">
-                    <div style="font-family: 'JetBrains Mono', monospace; font-size: 0.72rem; font-weight: 600; color: #EF4444; text-transform: uppercase; margin-bottom: 4px;">
+                <div style="background: rgba(236, 72, 153, 0.08); border: 1px solid rgba(236, 72, 153, 0.32); border-left: 3px solid #EC4899; border-radius: 6px; padding: 12px 14px; margin-top: 14px; margin-bottom: 6px;">
+                    <div style="font-family: 'JetBrains Mono', monospace; font-size: 0.72rem; font-weight: 600; color: #F472B6; text-transform: uppercase; margin-bottom: 4px;">
                         HARDWARE NOTICE // POWER METER REQUIRED FOR OPTIMAL PREDICTIONS
                     </div>
-                    <div style="color: #FCA5A5; font-size: 0.83rem; line-height: 1.5;">
+                    <div style="color: #FBCFE8; font-size: 0.83rem; line-height: 1.5;">
                         A power meter is necessary for correct predictions and smooth working of the system. Without direct mechanical strain gauge readings, the pipeline must rely on approximated power estimates. If you still want to proceed without a power meter, you can continue.
                     </div>
                 </div>

@@ -12,15 +12,18 @@ def apply_custom_css():
     }
 
     .stApp {
-        background-color: #07090E;
+        background:
+            radial-gradient(circle at 12% 8%, rgba(255, 85, 0, 0.07) 0%, transparent 36%),
+            radial-gradient(circle at 88% 14%, rgba(34, 211, 238, 0.06) 0%, transparent 34%),
+            #06080E;
         color: #E2E8F0;
     }
 
     /* Minimalist Technical Header */
     header[data-testid="stHeader"] {
-        background: rgba(7, 9, 14, 0.85) !important;
+        background: rgba(6, 8, 14, 0.82) !important;
         backdrop-filter: blur(16px);
-        border-bottom: 1px solid #161D2B;
+        border-bottom: 1px solid rgba(148, 163, 184, 0.10);
     }
 
     /* Precision Sidebar */
@@ -105,15 +108,15 @@ def apply_custom_css():
     }
 
     .telemetry-indicator.positive {
-        background: rgba(16, 185, 129, 0.1);
-        color: #10B981;
-        border: 1px solid rgba(16, 185, 129, 0.25);
+        background: rgba(34, 211, 238, 0.10);
+        color: #22D3EE;
+        border: 1px solid rgba(34, 211, 238, 0.28);
     }
 
     .telemetry-indicator.negative {
-        background: rgba(244, 63, 94, 0.1);
-        color: #F43F5E;
-        border: 1px solid rgba(244, 63, 94, 0.25);
+        background: rgba(236, 72, 153, 0.10);
+        color: #F472B6;
+        border: 1px solid rgba(236, 72, 153, 0.30);
     }
 
     .telemetry-indicator.neutral {
@@ -128,24 +131,93 @@ def apply_custom_css():
         font-size: 0.7rem;
         letter-spacing: 0.06em;
         text-transform: uppercase;
-        padding: 3px 8px;
-        border-radius: 4px;
-        background: #111722;
+        padding: 3px 9px;
+        border-radius: 5px;
+        background: rgba(17, 23, 34, 0.85);
         border: 1px solid #1E283A;
         color: #94A3B8;
         display: inline-block;
     }
 
     .tech-tag.active {
-        background: rgba(255, 75, 0, 0.1);
-        border-color: rgba(255, 75, 0, 0.35);
-        color: #FF4B00;
+        background: rgba(255, 85, 0, 0.12);
+        border-color: rgba(255, 85, 0, 0.38);
+        color: #FF6B2B;
     }
 
     .tech-tag.live {
-        background: rgba(16, 185, 129, 0.1);
-        border-color: rgba(16, 185, 129, 0.35);
-        color: #10B981;
+        background: rgba(34, 211, 238, 0.10);
+        border-color: rgba(34, 211, 238, 0.32);
+        color: #22D3EE;
+    }
+
+    .tech-tag.alert {
+        background: rgba(236, 72, 153, 0.10);
+        border-color: rgba(236, 72, 153, 0.32);
+        color: #F472B6;
+    }
+
+    .tech-tag.indigo {
+        background: rgba(129, 140, 248, 0.10);
+        border-color: rgba(129, 140, 248, 0.32);
+        color: #A5B4FC;
+    }
+
+    /* Modernized Streamlit Alerts (replaces default green/red/yellow) */
+    div[data-testid="stAlert"] > div {
+        background-color: rgba(11, 15, 24, 0.92) !important;
+        border: 1px solid rgba(148, 163, 184, 0.14) !important;
+        border-radius: 8px !important;
+        color: #E2E8F0 !important;
+        backdrop-filter: blur(10px);
+    }
+
+    div[data-testid="stAlert"]:has([data-testid="stAlertContentSuccess"]) > div {
+        background: rgba(34, 211, 238, 0.08) !important;
+        border: 1px solid rgba(34, 211, 238, 0.26) !important;
+        border-left: 3px solid #22D3EE !important;
+        color: #CFFAFE !important;
+    }
+
+    div[data-testid="stAlert"]:has([data-testid="stAlertContentSuccess"]) svg {
+        fill: #22D3EE !important;
+        color: #22D3EE !important;
+    }
+
+    div[data-testid="stAlert"]:has([data-testid="stAlertContentError"]) > div {
+        background: rgba(236, 72, 153, 0.08) !important;
+        border: 1px solid rgba(236, 72, 153, 0.28) !important;
+        border-left: 3px solid #EC4899 !important;
+        color: #FCE7F3 !important;
+    }
+
+    div[data-testid="stAlert"]:has([data-testid="stAlertContentError"]) svg {
+        fill: #F472B6 !important;
+        color: #F472B6 !important;
+    }
+
+    div[data-testid="stAlert"]:has([data-testid="stAlertContentWarning"]) > div {
+        background: rgba(251, 191, 36, 0.08) !important;
+        border: 1px solid rgba(251, 191, 36, 0.28) !important;
+        border-left: 3px solid #FBBF24 !important;
+        color: #FEF3C7 !important;
+    }
+
+    div[data-testid="stAlert"]:has([data-testid="stAlertContentWarning"]) svg {
+        fill: #FBBF24 !important;
+        color: #FBBF24 !important;
+    }
+
+    div[data-testid="stAlert"]:has([data-testid="stAlertContentInfo"]) > div {
+        background: rgba(129, 140, 248, 0.08) !important;
+        border: 1px solid rgba(129, 140, 248, 0.28) !important;
+        border-left: 3px solid #818CF8 !important;
+        color: #E0E7FF !important;
+    }
+
+    div[data-testid="stAlert"]:has([data-testid="stAlertContentInfo"]) svg {
+        fill: #A5B4FC !important;
+        color: #A5B4FC !important;
     }
 
     /* Streamlit Containers Border Tuning */
@@ -176,15 +248,16 @@ def apply_custom_css():
     }
 
     .stButton > button[kind="primary"] {
-        background: #FF4B00 !important;
-        border: 1px solid #FF5E19 !important;
+        background: linear-gradient(135deg, #FF5500 0%, #FF772E 100%) !important;
+        border: 1px solid rgba(255, 133, 52, 0.55) !important;
         color: #FFFFFF !important;
-        box-shadow: 0 1px 3px rgba(0,0,0,0.4) !important;
+        box-shadow: 0 4px 18px rgba(255, 85, 0, 0.25) !important;
     }
 
     .stButton > button[kind="primary"]:hover {
-        background: #E04200 !important;
-        border-color: #FF6E2E !important;
+        background: linear-gradient(135deg, #E84D00 0%, #FF681A 100%) !important;
+        border-color: #FF8547 !important;
+        box-shadow: 0 6px 24px rgba(255, 85, 0, 0.35) !important;
     }
 
     /* Link Button override */
@@ -250,11 +323,75 @@ def apply_custom_css():
 
     /* Telemetry Panel Box */
     .telemetry-panel {
-        background: #0B0E15;
-        border: 1px solid #161D2B;
-        border-radius: 8px;
+        background: rgba(11, 15, 24, 0.85);
+        border: 1px solid rgba(148, 163, 184, 0.12);
+        border-radius: 10px;
         padding: 22px;
         margin-bottom: 20px;
+        transition: border-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .telemetry-panel:hover {
+        border-color: rgba(148, 163, 184, 0.24);
+    }
+
+    /* Modern Landing Page Components */
+    .landing-hero-badge {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        font-family: 'JetBrains Mono', monospace;
+        font-size: 0.72rem;
+        letter-spacing: 0.1em;
+        text-transform: uppercase;
+        color: #22D3EE;
+        background: rgba(34, 211, 238, 0.08);
+        border: 1px solid rgba(34, 211, 238, 0.25);
+        padding: 5px 12px;
+        border-radius: 999px;
+        margin-bottom: 16px;
+    }
+
+    .landing-hero-title {
+        font-size: 3rem;
+        font-weight: 700;
+        line-height: 1.08;
+        letter-spacing: -0.03em;
+        color: #F8FAFC;
+        margin: 0 0 16px 0;
+    }
+
+    .landing-hero-gradient {
+        background: linear-gradient(95deg, #FF5500 0%, #FF8A3D 45%, #22D3EE 100%);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+    }
+
+    .landing-glass-card {
+        background: linear-gradient(160deg, rgba(16, 22, 34, 0.92) 0%, rgba(10, 14, 22, 0.96) 100%);
+        border: 1px solid rgba(148, 163, 184, 0.13);
+        border-radius: 12px;
+        padding: 22px 24px;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+        transition: border-color 0.22s ease, transform 0.22s ease;
+    }
+
+    .landing-glass-card:hover {
+        border-color: rgba(34, 211, 238, 0.30);
+    }
+
+    .landing-kpi-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 12px;
+        margin-top: 18px;
+    }
+
+    .landing-kpi-item {
+        background: rgba(6, 8, 14, 0.75);
+        border: 1px solid rgba(148, 163, 184, 0.10);
+        border-radius: 8px;
+        padding: 12px 14px;
     }
 
     /* Clean Code Block */
